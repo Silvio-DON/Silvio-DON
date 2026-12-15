@@ -21,6 +21,7 @@ Now I build data pipelines and LLM-powered apps that answer real business questi
 | [**mvp-recarga-ve**](https://github.com/Silvio-DON/mvp-recarga-ve) | End-to-end **Bronze → Silver → Gold** pipeline crossing 3 public datasets (Senatran, IBGE, ANEEL — 1M+ rows) to assess EV-charging demand in condominiums in Sorocaba | Databricks · PySpark · Delta Lake · Unity Catalog |
 | [**crc-investimentos**](https://github.com/Silvio-DON/crc-investimentos) | **ML client-risk classifier** for investment advisory: 4 models + GridSearchCV (best: SVM, 79% F1), served via Flask API with tests and web UI | scikit-learn · Flask · pytest |
 | [**tutor-cpa**](https://github.com/Silvio-DON/tutor-cpa) | AI tutor for the CPA financial certification (ANBIMA): official tables in the system prompt + low temperature to reduce hallucinations | Python · Gemini API · Prompt engineering |
+| [**certificado-digital-automation**](https://github.com/Silvio-DON/certificado-digital-automation) | Renewal-alert automation for digital certificates: expiry prioritization (30-day window) + renewal messages, fictitious data, tests and CI | Python · pytest · GitHub Actions |
 | [**silvio-invest-mvp**](https://github.com/Silvio-DON/silvio-invest-mvp) | Product MVP for an AI wealth-management idea: wireframes, product and sprint backlog | Product · Agile |
 
 ---
